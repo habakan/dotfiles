@@ -37,10 +37,11 @@ description = "fuzzy jump to agent/tab/workspace"
 width = "80%"
 height = "60%"
 
+# type = "shell" は path_helper で /usr/bin が先に来るため Homebrew を優先し Xcode shim を避ける
 [[keys.command]]
 key = "prefix+o"
 type = "shell"
-command = "$HOME/bin/herdr-jump --attention"
+command = "PATH=/opt/homebrew/bin:$PATH $HOME/bin/herdr-jump --attention"
 description = "jump to the agent that needs attention"
 
 [terminal]
