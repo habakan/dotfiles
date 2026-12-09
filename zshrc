@@ -70,6 +70,8 @@ hr() {
 
 export PATH="$HOME/.local/bin:$PATH"
 export GPG_TTY=$(tty)
+# cf (Cloudflare CLI) の OAuth 資格情報を macOS キーチェーンの鍵で暗号化する
+export CLOUDFLARE_AUTH_USE_KEYRING=true
 
 # dotfiles/bin (deploy で ~/bin に張る)
 export PATH="$HOME/bin:$PATH"
